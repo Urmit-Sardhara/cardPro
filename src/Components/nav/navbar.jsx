@@ -2,7 +2,7 @@ import style from "./nav.module.css"
 function navbar() {
   return (
     <div className={style.bd}>
-        <div><img src="./src/favicon.png" alt="" /></div>
+        <div><img src="/favicon.png" alt="" /></div>
         <div> 
         <p className={style}>Home</p>
         <p>Blog</p>
